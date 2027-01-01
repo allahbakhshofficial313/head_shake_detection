@@ -2,4 +2,4 @@ customtkinter
 mediapipe
 opencv-python
 numpy
-pillow
+pillow>=13.0.0
