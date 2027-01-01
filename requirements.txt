@@ -1,0 +1,17 @@
+customtkinter
+mediapipe
+opencv-python
+numpy
+pillow
+
+
+
+.\.venv\Scripts\Activate
+python -m pip install customtkinter mediapipe opencv-python numpy pillow
+python apps.py
+
+pause
+# Agar Virtual Environment activate nahi ho raha to yeh use karo:
+
+python -m pip install customtkinter mediapipe opencv-python numpy pillow
+python apps.py
