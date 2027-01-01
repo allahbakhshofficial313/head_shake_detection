@@ -1,0 +1,5 @@
+customtkinter
+mediapipe
+opencv-python
+numpy
+pillow>=13.0.0
